@@ -1,0 +1,31 @@
+{
+  "vct": "https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json",
+  "vct#integrity": "sha256-OeH4+V5QDt99l5ocsEB0siXHpkrwE608PfKvxG39h7E=",
+  "iat": 1797849000,
+  "exp": 1829385000,
+  "status": {
+    "status_list": {
+      "idx": 48213,
+      "uri": "https://service.example.org/status/1"
+    }
+  },
+  "given_name": "Alexandra Maria",
+  "family_name": "Example",
+  "job_title": "Service Designer",
+  "email": "alexandra.example@company.example.com",
+  "phone_number": "+358401234567",
+  "employment_start_date": "2021-03-01",
+  "position_start_date": "2025-09-01",
+  "employer_legal_name": "Example Company Oy",
+  "employer_verification": "verified",
+  "employer_registration_number": "1234567-8",
+  "employer_vat_number": "FI12345678",
+  "employer_euid": "FIFPRO.1234567-8",
+  "employer_trade_names": [
+    "Example Design"
+  ],
+  "employer_uri": "https://company.example.com",
+  "employer_address": "Esimerkkikatu 1, 00100 Helsinki, Finland",
+  "employer_email": "info@company.example.com",
+  "employer_phone": "+358101234567"
+}

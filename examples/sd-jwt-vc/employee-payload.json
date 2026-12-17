@@ -1,0 +1,42 @@
+{
+  "iss": "https://issuer.example.org",
+  "fed": "https://issuer.example.org",
+  "vct": "https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json",
+  "vct#integrity": "sha256-OeH4+V5QDt99l5ocsEB0siXHpkrwE608PfKvxG39h7E=",
+  "iat": 1797849000,
+  "exp": 1829385000,
+  "status": {
+    "status_list": {
+      "idx": 48213,
+      "uri": "https://service.example.org/status/1"
+    }
+  },
+  "cnf": {
+    "jwk": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "NwBHuJ5Vhvb9hOZiACrfeWsRiJ5UQW1hZQ1PM7Jcfcw",
+      "y": "B_xa5W9pSdJmvuCPP8vDvQJbBFPwY39YZ6xTC7-oCOo"
+    }
+  },
+  "_sd": [
+    "4_lHLvzVUgA3kStDlIbZfRCOvFySo296LMhR50CXXMs",
+    "8KxAh29EDoEuCEL02gS1AXOJsH7dSs58lWTC_I4R-hM",
+    "97C8bif5txQ4_5R25CXfMQAkhjt0tE1Vc5MsUAqji9A",
+    "EcX3jn3RglZFlsFw1YRJhE3sU1J_quPBQNqGlsZsxeA",
+    "NWNpI8eGbS9uBwPfAmyYYx1V-qmYbXjiIdyyo9ybRDw",
+    "UC84Yefk7omP8u4awi5iKduveFBxb8D3PXOBHWXhZQ0",
+    "WcLqq2RzPU7rQHbs9pN0F6k6_WKU0Rv9cLeqt1Qtz5E",
+    "ZrG8MnxOhd6ZK53lMdjkxWMUqPjOc3qMpkBPRpHpj4g",
+    "dLkR4_wpRxZuy4uLyhNYv322_YrAOZaw-1N4xiQKeM8",
+    "g7I1EgZjmBoBj5WyWrKMrb1a-yDdmzwPP74xIURenrI",
+    "kLDS0LLeb1uEBcgqoVhM2sBEEq68SKyuUiKnhvUw3uc",
+    "nKdBcN-Ycq5VCJX7hz6C-4_PLe1xScTL-lbt3sBm_eM",
+    "oguNzQuVD42afq8cGUsS6MK9uVCRDMr7J-e8EZ9CGY4",
+    "t6yZTPeBQDOuRA1qTPDSN8cW4bVqBYz5OZe7_1h4yAM",
+    "tNyOx27gCpw2Fkyd3Bk9zZFIxReLOWGgVB87P3lXeQk",
+    "wiwrjSohAQSl6pr5Jgct2lRiwHBcF5nD0YQtMLvHKps",
+    "zKfenGpeLdioxrJCbihLFhqn5c3Vv6Tl-LikwgQZhtE"
+  ],
+  "_sd_alg": "sha-256"
+}

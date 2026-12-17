@@ -1,0 +1,142 @@
+{
+  "en": {
+    "name": "Employee credential",
+    "description": "Proof of employment, issued on the employer's behalf",
+    "labels": {
+      "given_name": "Given names", "family_name": "Family name", "job_title": "Title",
+      "email": "Email", "phone_number": "Phone",
+      "employment_start_date": "Employment started", "employment_end_date": "Employment ends",
+      "position_start_date": "In current position since", "position_end_date": "Current position ends",
+      "employer_legal_name": "Employer", "employer_trade_names": "Employer's trade names",
+      "employer_verification": "Verification of the employer",
+      "employer_registration_number": "Employer's business register number",
+      "employer_vat_number": "Employer's VAT number", "employer_euid": "Employer's EUID",
+      "employer_lei": "Employer's LEI", "employer_eori": "Employer's EORI number",
+      "employer_excise_number": "Employer's excise number",
+      "employer_tax_reference": "Employer's tax reference number",
+      "employer_other_ids": "Employer's other identifiers",
+      "employer_uri": "Employer's website", "employer_address": "Employer's address",
+      "employer_email": "Employer's email", "employer_phone": "Employer's phone"
+    }
+  },
+  "fi": {
+    "name": "Työntekijätodiste",
+    "description": "Todiste työsuhteesta, myönnetty työnantajan puolesta",
+    "labels": {
+      "given_name": "Etunimet", "family_name": "Sukunimi", "job_title": "Tehtävänimike",
+      "email": "Sähköposti", "phone_number": "Puhelin",
+      "employment_start_date": "Työsuhde alkoi", "employment_end_date": "Työsuhde päättyy",
+      "position_start_date": "Nykyisessä tehtävässä alkaen", "position_end_date": "Nykyinen tehtävä päättyy",
+      "employer_legal_name": "Työnantaja", "employer_trade_names": "Työnantajan toiminimet",
+      "employer_verification": "Työnantajan varmennus",
+      "employer_registration_number": "Työnantajan Y-tunnus tai rekisterinumero",
+      "employer_vat_number": "Työnantajan ALV-numero", "employer_euid": "Työnantajan EUID-tunniste",
+      "employer_lei": "Työnantajan LEI-tunnus", "employer_eori": "Työnantajan EORI-numero",
+      "employer_excise_number": "Työnantajan valmisteveronumero",
+      "employer_tax_reference": "Työnantajan verotunniste",
+      "employer_other_ids": "Työnantajan muut tunnisteet",
+      "employer_uri": "Työnantajan verkkosivut", "employer_address": "Työnantajan osoite",
+      "employer_email": "Työnantajan sähköposti", "employer_phone": "Työnantajan puhelin"
+    }
+  },
+  "de": {
+    "name": "Beschäftigtennachweis",
+    "description": "Nachweis eines Beschäftigungsverhältnisses, ausgestellt im Auftrag des Arbeitgebers",
+    "labels": {
+      "given_name": "Vornamen", "family_name": "Nachname", "job_title": "Funktion",
+      "email": "E-Mail", "phone_number": "Telefon",
+      "employment_start_date": "Beschäftigt seit", "employment_end_date": "Beschäftigung endet",
+      "position_start_date": "In aktueller Funktion seit", "position_end_date": "Aktuelle Funktion endet",
+      "employer_legal_name": "Arbeitgeber", "employer_trade_names": "Handelsnamen des Arbeitgebers",
+      "employer_verification": "Überprüfung des Arbeitgebers",
+      "employer_registration_number": "Handelsregisternummer des Arbeitgebers",
+      "employer_vat_number": "USt-IdNr. des Arbeitgebers", "employer_euid": "EUID des Arbeitgebers",
+      "employer_lei": "LEI des Arbeitgebers", "employer_eori": "EORI-Nummer des Arbeitgebers",
+      "employer_excise_number": "Verbrauchsteuernummer des Arbeitgebers",
+      "employer_tax_reference": "Steuernummer des Arbeitgebers",
+      "employer_other_ids": "Weitere Kennungen des Arbeitgebers",
+      "employer_uri": "Website des Arbeitgebers", "employer_address": "Anschrift des Arbeitgebers",
+      "employer_email": "E-Mail des Arbeitgebers", "employer_phone": "Telefon des Arbeitgebers"
+    }
+  },
+  "es": {
+    "name": "Credencial de empleado",
+    "description": "Prueba de una relación laboral, emitida en nombre del empleador",
+    "labels": {
+      "given_name": "Nombres", "family_name": "Apellidos", "job_title": "Cargo",
+      "email": "Correo electrónico", "phone_number": "Teléfono",
+      "employment_start_date": "Inicio del empleo", "employment_end_date": "Fin del empleo",
+      "position_start_date": "En el puesto actual desde", "position_end_date": "Fin del puesto actual",
+      "employer_legal_name": "Empleador", "employer_trade_names": "Nombres comerciales del empleador",
+      "employer_verification": "Verificación del empleador",
+      "employer_registration_number": "Número de registro mercantil del empleador",
+      "employer_vat_number": "Número de IVA del empleador", "employer_euid": "EUID del empleador",
+      "employer_lei": "LEI del empleador", "employer_eori": "Número EORI del empleador",
+      "employer_excise_number": "Número de impuestos especiales del empleador",
+      "employer_tax_reference": "Número de referencia fiscal del empleador",
+      "employer_other_ids": "Otros identificadores del empleador",
+      "employer_uri": "Sitio web del empleador", "employer_address": "Dirección del empleador",
+      "employer_email": "Correo electrónico del empleador", "employer_phone": "Teléfono del empleador"
+    }
+  },
+  "fr": {
+    "name": "Attestation d'employé",
+    "description": "Preuve d'une relation de travail, délivrée au nom de l'employeur",
+    "labels": {
+      "given_name": "Prénoms", "family_name": "Nom de famille", "job_title": "Fonction",
+      "email": "E-mail", "phone_number": "Téléphone",
+      "employment_start_date": "Début de l'emploi", "employment_end_date": "Fin de l'emploi",
+      "position_start_date": "Au poste actuel depuis", "position_end_date": "Fin du poste actuel",
+      "employer_legal_name": "Employeur", "employer_trade_names": "Noms commerciaux de l'employeur",
+      "employer_verification": "Vérification de l'employeur",
+      "employer_registration_number": "Numéro d'immatriculation de l'employeur",
+      "employer_vat_number": "Numéro de TVA de l'employeur", "employer_euid": "EUID de l'employeur",
+      "employer_lei": "LEI de l'employeur", "employer_eori": "Numéro EORI de l'employeur",
+      "employer_excise_number": "Numéro d'accise de l'employeur",
+      "employer_tax_reference": "Numéro de référence fiscale de l'employeur",
+      "employer_other_ids": "Autres identifiants de l'employeur",
+      "employer_uri": "Site web de l'employeur", "employer_address": "Adresse de l'employeur",
+      "employer_email": "E-mail de l'employeur", "employer_phone": "Téléphone de l'employeur"
+    }
+  },
+  "nl": {
+    "name": "Werknemersbewijs",
+    "description": "Bewijs van een dienstverband, uitgegeven namens de werkgever",
+    "labels": {
+      "given_name": "Voornamen", "family_name": "Achternaam", "job_title": "Functie",
+      "email": "E-mail", "phone_number": "Telefoon",
+      "employment_start_date": "In dienst sinds", "employment_end_date": "Dienstverband eindigt",
+      "position_start_date": "In huidige functie sinds", "position_end_date": "Huidige functie eindigt",
+      "employer_legal_name": "Werkgever", "employer_trade_names": "Handelsnamen van de werkgever",
+      "employer_verification": "Verificatie van de werkgever",
+      "employer_registration_number": "Handelsregisternummer van de werkgever",
+      "employer_vat_number": "Btw-nummer van de werkgever", "employer_euid": "EUID van de werkgever",
+      "employer_lei": "LEI van de werkgever", "employer_eori": "EORI-nummer van de werkgever",
+      "employer_excise_number": "Accijnsnummer van de werkgever",
+      "employer_tax_reference": "Fiscaal nummer van de werkgever",
+      "employer_other_ids": "Andere identificatienummers van de werkgever",
+      "employer_uri": "Website van de werkgever", "employer_address": "Adres van de werkgever",
+      "employer_email": "E-mail van de werkgever", "employer_phone": "Telefoon van de werkgever"
+    }
+  },
+  "sv": {
+    "name": "Anställningsintyg",
+    "description": "Bevis på anställning, utfärdat för arbetsgivarens räkning",
+    "labels": {
+      "given_name": "Förnamn", "family_name": "Efternamn", "job_title": "Titel",
+      "email": "E-post", "phone_number": "Telefon",
+      "employment_start_date": "Anställd sedan", "employment_end_date": "Anställningen upphör",
+      "position_start_date": "I nuvarande befattning sedan", "position_end_date": "Nuvarande befattning upphör",
+      "employer_legal_name": "Arbetsgivare", "employer_trade_names": "Arbetsgivarens firmanamn",
+      "employer_verification": "Verifiering av arbetsgivaren",
+      "employer_registration_number": "Arbetsgivarens organisationsnummer",
+      "employer_vat_number": "Arbetsgivarens momsnummer", "employer_euid": "Arbetsgivarens EUID",
+      "employer_lei": "Arbetsgivarens LEI-kod", "employer_eori": "Arbetsgivarens EORI-nummer",
+      "employer_excise_number": "Arbetsgivarens punktskattenummer",
+      "employer_tax_reference": "Arbetsgivarens skattenummer",
+      "employer_other_ids": "Arbetsgivarens övriga identifierare",
+      "employer_uri": "Arbetsgivarens webbplats", "employer_address": "Arbetsgivarens adress",
+      "employer_email": "Arbetsgivarens e-post", "employer_phone": "Arbetsgivarens telefon"
+    }
+  }
+}

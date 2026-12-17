@@ -1,0 +1,157 @@
+[
+  {
+    "digest": "tNyOx27gCpw2Fkyd3Bk9zZFIxReLOWGgVB87P3lXeQk",
+    "disclosure": "WyJKX1ltaEk3Q1JFSjhja3pUZU9rT3lBIiwiZ2l2ZW5fbmFtZSIsIkFsZXhhbmRyYSBNYXJpYSJd",
+    "contents": [
+      "J_YmhI7CREJ8ckzTeOkOyA",
+      "given_name",
+      "Alexandra Maria"
+    ]
+  },
+  {
+    "digest": "WcLqq2RzPU7rQHbs9pN0F6k6_WKU0Rv9cLeqt1Qtz5E",
+    "disclosure": "WyJ4YUNIR1lXeXlNbDVPOFNpUnJUYTVBIiwiZmFtaWx5X25hbWUiLCJFeGFtcGxlIl0",
+    "contents": [
+      "xaCHGYWyyMl5O8SiRrTa5A",
+      "family_name",
+      "Example"
+    ]
+  },
+  {
+    "digest": "dLkR4_wpRxZuy4uLyhNYv322_YrAOZaw-1N4xiQKeM8",
+    "disclosure": "WyJ0aDE3RUdGNVE4WmpkQ3VoSGJlUDJRIiwiam9iX3RpdGxlIiwiU2VydmljZSBEZXNpZ25lciJd",
+    "contents": [
+      "th17EGF5Q8ZjdCuhHbeP2Q",
+      "job_title",
+      "Service Designer"
+    ]
+  },
+  {
+    "digest": "kLDS0LLeb1uEBcgqoVhM2sBEEq68SKyuUiKnhvUw3uc",
+    "disclosure": "WyIyWE1RendPQlotZWR0eDdlYmJ2LXpBIiwiZW1haWwiLCJhbGV4YW5kcmEuZXhhbXBsZUBjb21wYW55LmV4YW1wbGUuY29tIl0",
+    "contents": [
+      "2XMQzwOBZ-edtx7ebbv-zA",
+      "email",
+      "alexandra.example@company.example.com"
+    ]
+  },
+  {
+    "digest": "ZrG8MnxOhd6ZK53lMdjkxWMUqPjOc3qMpkBPRpHpj4g",
+    "disclosure": "WyJNOHVJZ1JrM19xWjZwc1VaaDdiVmxBIiwicGhvbmVfbnVtYmVyIiwiKzM1ODQwMTIzNDU2NyJd",
+    "contents": [
+      "M8uIgRk3_qZ6psUZh7bVlA",
+      "phone_number",
+      "+358401234567"
+    ]
+  },
+  {
+    "digest": "t6yZTPeBQDOuRA1qTPDSN8cW4bVqBYz5OZe7_1h4yAM",
+    "disclosure": "WyJlUWtDbFR2Sm8tdnJIWTAyRGlsd3dnIiwiZW1wbG95bWVudF9zdGFydF9kYXRlIiwiMjAyMS0wMy0wMSJd",
+    "contents": [
+      "eQkClTvJo-vrHY02Dilwwg",
+      "employment_start_date",
+      "2021-03-01"
+    ]
+  },
+  {
+    "digest": "4_lHLvzVUgA3kStDlIbZfRCOvFySo296LMhR50CXXMs",
+    "disclosure": "WyJZNktVRXljc2hteGEyNTZlb1NpQTZBIiwicG9zaXRpb25fc3RhcnRfZGF0ZSIsIjIwMjUtMDktMDEiXQ",
+    "contents": [
+      "Y6KUEycshmxa256eoSiA6A",
+      "position_start_date",
+      "2025-09-01"
+    ]
+  },
+  {
+    "digest": "nKdBcN-Ycq5VCJX7hz6C-4_PLe1xScTL-lbt3sBm_eM",
+    "disclosure": "WyJZbWdYMWZkMDM4b1BndXljb25GMllBIiwiZW1wbG95ZXJfbGVnYWxfbmFtZSIsIkV4YW1wbGUgQ29tcGFueSBPeSJd",
+    "contents": [
+      "YmgX1fd038oPguyconF2YA",
+      "employer_legal_name",
+      "Example Company Oy"
+    ]
+  },
+  {
+    "digest": "zKfenGpeLdioxrJCbihLFhqn5c3Vv6Tl-LikwgQZhtE",
+    "disclosure": "WyJ6S0ROTXoxcTU1aERVQkltSTF2RHFnIiwiZW1wbG95ZXJfdmVyaWZpY2F0aW9uIiwidmVyaWZpZWQiXQ",
+    "contents": [
+      "zKDNMz1q55hDUBImI1vDqg",
+      "employer_verification",
+      "verified"
+    ]
+  },
+  {
+    "digest": "wiwrjSohAQSl6pr5Jgct2lRiwHBcF5nD0YQtMLvHKps",
+    "disclosure": "WyJIQ1BYLU92TzFUUDRzRkVUd0NGRmFnIiwiZW1wbG95ZXJfcmVnaXN0cmF0aW9uX251bWJlciIsIjEyMzQ1NjctOCJd",
+    "contents": [
+      "HCPX-OvO1TP4sFETwCFFag",
+      "employer_registration_number",
+      "1234567-8"
+    ]
+  },
+  {
+    "digest": "g7I1EgZjmBoBj5WyWrKMrb1a-yDdmzwPP74xIURenrI",
+    "disclosure": "WyJpdXpOMmtIekdvNnhDaFVaRTNQOGZnIiwiZW1wbG95ZXJfdmF0X251bWJlciIsIkZJMTIzNDU2NzgiXQ",
+    "contents": [
+      "iuzN2kHzGo6xChUZE3P8fg",
+      "employer_vat_number",
+      "FI12345678"
+    ]
+  },
+  {
+    "digest": "NWNpI8eGbS9uBwPfAmyYYx1V-qmYbXjiIdyyo9ybRDw",
+    "disclosure": "WyIzMDhaMTlJZHRUQUFJam14YjgtWjJRIiwiZW1wbG95ZXJfZXVpZCIsIkZJRlBSTy4xMjM0NTY3LTgiXQ",
+    "contents": [
+      "308Z19IdtTAAIjmxb8-Z2Q",
+      "employer_euid",
+      "FIFPRO.1234567-8"
+    ]
+  },
+  {
+    "digest": "97C8bif5txQ4_5R25CXfMQAkhjt0tE1Vc5MsUAqji9A",
+    "disclosure": "WyJVMy1iODJBOC0zYS01SGNIN3RRSVdRIiwiZW1wbG95ZXJfdHJhZGVfbmFtZXMiLFsiRXhhbXBsZSBEZXNpZ24iXV0",
+    "contents": [
+      "U3-b82A8-3a-5HcH7tQIWQ",
+      "employer_trade_names",
+      [
+        "Example Design"
+      ]
+    ]
+  },
+  {
+    "digest": "UC84Yefk7omP8u4awi5iKduveFBxb8D3PXOBHWXhZQ0",
+    "disclosure": "WyJqUEZsaUpobkUyWVdva28xOTgxcGdnIiwiZW1wbG95ZXJfdXJpIiwiaHR0cHM6Ly9jb21wYW55LmV4YW1wbGUuY29tIl0",
+    "contents": [
+      "jPFliJhnE2YWoko1981pgg",
+      "employer_uri",
+      "https://company.example.com"
+    ]
+  },
+  {
+    "digest": "8KxAh29EDoEuCEL02gS1AXOJsH7dSs58lWTC_I4R-hM",
+    "disclosure": "WyJxdkQ3Qm1WdGY5MGZSaGZDOUlSMHdRIiwiZW1wbG95ZXJfYWRkcmVzcyIsIkVzaW1lcmtraWthdHUgMSwgMDAxMDAgSGVsc2lua2ksIEZpbmxhbmQiXQ",
+    "contents": [
+      "qvD7BmVtf90fRhfC9IR0wQ",
+      "employer_address",
+      "Esimerkkikatu 1, 00100 Helsinki, Finland"
+    ]
+  },
+  {
+    "digest": "oguNzQuVD42afq8cGUsS6MK9uVCRDMr7J-e8EZ9CGY4",
+    "disclosure": "WyJGajVTVVdCdjJJSnFQeUVJaXQwcnVnIiwiZW1wbG95ZXJfZW1haWwiLCJpbmZvQGNvbXBhbnkuZXhhbXBsZS5jb20iXQ",
+    "contents": [
+      "Fj5SUWBv2IJqPyEIit0rug",
+      "employer_email",
+      "info@company.example.com"
+    ]
+  },
+  {
+    "digest": "EcX3jn3RglZFlsFw1YRJhE3sU1J_quPBQNqGlsZsxeA",
+    "disclosure": "WyJ0RXlLZVFyUnlUVF83NlNoZzI3WXdnIiwiZW1wbG95ZXJfcGhvbmUiLCIrMzU4MTAxMjM0NTY3Il0",
+    "contents": [
+      "tEyKeQrRyTT_76Shg27Ywg",
+      "employer_phone",
+      "+358101234567"
+    ]
+  }
+]

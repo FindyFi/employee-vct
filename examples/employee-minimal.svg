@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 540" width="856" height="540" role="img" aria-labelledby="title desc">
+  <title id="title"> , Example Company Oy</title>
+  <desc id="desc"> , , Example Company Oy 1234567-8 (trial)</desc>
+  <defs>
+    <clipPath id="card"><rect width="856" height="540" rx="32"/></clipPath>
+    <clipPath id="text-area"><rect x="56" y="0" width="744" height="440"/></clipPath>
+    <clipPath id="header-area"><rect x="152" y="0" width="648" height="160"/></clipPath>
+    <clipPath id="footer-left"><rect x="56" y="440" width="440" height="100"/></clipPath>
+    <clipPath id="footer-right"><rect x="520" y="440" width="280" height="100"/></clipPath>
+    <style>
+      .text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #ffffff; }
+      .text div { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+      .text .header { position: absolute; top: 0; left: 112px; right: 0; height: 88px; display: flex; align-items: center; }
+      .header .employer { font-size: 32px; font-weight: 600; line-height: 1.2; -webkit-line-clamp: 2; }
+      .body { position: absolute; top: 160px; left: 0; right: 0; }
+      .name { font-size: 48px; font-weight: 700; line-height: 1.12; -webkit-line-clamp: 2; }
+      .job { margin-top: 14px; font-size: 30px; line-height: 1.2; color: #8ef4ff; -webkit-line-clamp: 2; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="856" height="540" fill="#0d0342"/>
+    <!-- Background: the outline of a lanyard badge, and the footer band -->
+    <g fill="none" stroke="#1c1163" stroke-width="22">
+      <rect x="556" y="196" width="280" height="380" rx="34"/>
+      <path d="M696 196 L610 -20 M696 196 L782 -20"/>
+      <circle cx="696" cy="330" r="52"/>
+    </g>
+    <rect x="0" y="440" width="856" height="100" fill="#4ffaff"/>
+  </g>
+
+  <!-- Badge on a lanyard -->
+  <g fill="none" stroke="#4ffaff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M78 40 L96 66 L114 40"/>
+    <rect x="66" y="66" width="60" height="62" rx="8"/>
+    <circle cx="96" cy="90" r="9"/>
+    <path d="M80 116 C82 104 110 104 112 116"/>
+  </g>
+
+  <!-- Text: wrapped HTML where foreignObject is supported, single SVG lines elsewhere -->
+  <switch>
+    <foreignObject x="56" y="40" width="744" height="400" requiredExtensions="http://www.w3.org/1999/xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="text" style="position: relative; width: 744px; height: 400px;">
+        <div class="header"><div class="employer">Example Company Oy</div></div>
+        <div class="body">
+          <div class="name"> </div>
+          <div class="job"></div>
+        </div>
+      </div>
+    </foreignObject>
+    <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#ffffff">
+      <text x="168" y="95" font-size="32" font-weight="600" clip-path="url(#header-area)">Example Company Oy</text>
+      <g clip-path="url(#text-area)">
+        <text x="56" y="250" font-size="44" font-weight="700"> </text>
+        <text x="56" y="300" font-size="30" fill="#8ef4ff"></text>
+      </g>
+    </g>
+  </switch>
+  <g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="28" font-weight="700" fill="#0d0342">
+    <text x="56" y="500" clip-path="url(#footer-left)">1234567-8</text>
+    <text x="800" y="500" text-anchor="end" clip-path="url(#footer-right)">trial</text>
+  </g>
+</svg>

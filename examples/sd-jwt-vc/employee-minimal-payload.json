@@ -1,0 +1,28 @@
+{
+  "iss": "https://issuer.example.org",
+  "fed": "https://issuer.example.org",
+  "vct": "https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json",
+  "vct#integrity": "sha256-OeH4+V5QDt99l5ocsEB0siXHpkrwE608PfKvxG39h7E=",
+  "iat": 1797849000,
+  "exp": 1800441000,
+  "status": {
+    "status_list": {
+      "idx": 90871,
+      "uri": "https://service.example.org/status/1"
+    }
+  },
+  "cnf": {
+    "jwk": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "oXDws1BGHOrs7YokM8-ySbGERSgjX194tuyzjU-qjYQ",
+      "y": "wrlQvJUWRKkZyKxdmYAZKv53vEsNjNq5VBCgnQXB5WM"
+    }
+  },
+  "_sd": [
+    "AvE0L0FyvlOuORLtX2v0waDGwaor8o0ADYiQ1LJpwXg",
+    "K8fd_oG6gugUbQCaxtZVlhYgzY8DxzvbgfmCAoQNkvM",
+    "v7N9ep0wwON04fuFwm4Bd0TMoLMe4FbyT5epXdmjJeM"
+  ],
+  "_sd_alg": "sha-256"
+}

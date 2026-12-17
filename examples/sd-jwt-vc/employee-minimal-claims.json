@@ -1,0 +1,15 @@
+{
+  "vct": "https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json",
+  "vct#integrity": "sha256-OeH4+V5QDt99l5ocsEB0siXHpkrwE608PfKvxG39h7E=",
+  "iat": 1797849000,
+  "exp": 1800441000,
+  "status": {
+    "status_list": {
+      "idx": 90871,
+      "uri": "https://service.example.org/status/1"
+    }
+  },
+  "employer_legal_name": "Example Company Oy",
+  "employer_verification": "trial",
+  "employer_registration_number": "1234567-8"
+}

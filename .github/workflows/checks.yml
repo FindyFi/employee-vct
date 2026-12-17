@@ -1,0 +1,54 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  frozen:
+    name: Released versions are unchanged
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Compare each version with its tag
+        # A version is frozen once its tag exists (v0.1.0, v1.0.0, …): its type
+        # metadata in credentials/<version>. The card templates it uses are
+        # pinned by uri#integrity, which the integrity job checks.
+        run: |
+          status=0
+          for tag in $(git tag --list | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$'); do
+            dir="credentials/${tag#v}"
+            if ! git diff --exit-code --stat "$tag" -- "$dir"; then
+              echo "::error::$dir is frozen at tag $tag. Publish changes as a new version instead."
+              status=1
+            fi
+          done
+          exit $status
+
+  integrity:
+    name: Integrity hashes match the files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/check_integrity.py
+
+  generated:
+    name: Type metadata and templates match the generator
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/generate_type.py
+      - name: Nothing changed
+        run: |
+          if ! git diff --exit-code --stat; then
+            echo "::error::Run scripts/generate_type.py and scripts/generate_examples.py, and commit the result."
+            exit 1
+          fi

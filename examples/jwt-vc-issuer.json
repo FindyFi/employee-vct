@@ -1,0 +1,16 @@
+{
+  "issuer": "https://issuer.example.org",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "RKRhBlGGkpEHqBq-7sBipXL28xV6SS56FMBuDn6086U",
+        "y": "i1s7owyJUpvZN39lzOO8FHIIc4TC-t6NiaWvdisQnyY",
+        "kid": "employee-signing-key-1",
+        "use": "sig",
+        "alg": "ES256"
+      }
+    ]
+  }
+}

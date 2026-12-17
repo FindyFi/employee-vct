@@ -1,0 +1,18 @@
+{
+  "credentials": [
+    {
+      "id": "employee",
+      "format": "dc+sd-jwt",
+      "meta": {
+        "vct_values": ["https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json"]
+      },
+      "claims": [
+        { "path": ["employer_legal_name"] },
+        { "path": ["employer_registration_number"] },
+        { "path": ["employer_verification"] },
+        { "path": ["given_name"] },
+        { "path": ["family_name"] }
+      ]
+    }
+  ]
+}

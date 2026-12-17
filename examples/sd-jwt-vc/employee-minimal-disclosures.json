@@ -1,0 +1,29 @@
+[
+  {
+    "digest": "K8fd_oG6gugUbQCaxtZVlhYgzY8DxzvbgfmCAoQNkvM",
+    "disclosure": "WyI1WlY3NGRSXzdpQmtheG1BT0pkeGx3IiwiZW1wbG95ZXJfbGVnYWxfbmFtZSIsIkV4YW1wbGUgQ29tcGFueSBPeSJd",
+    "contents": [
+      "5ZV74dR_7iBkaxmAOJdxlw",
+      "employer_legal_name",
+      "Example Company Oy"
+    ]
+  },
+  {
+    "digest": "v7N9ep0wwON04fuFwm4Bd0TMoLMe4FbyT5epXdmjJeM",
+    "disclosure": "WyJLd1VlZF9JdUJJYmk1WXdBT3VuSmRnIiwiZW1wbG95ZXJfdmVyaWZpY2F0aW9uIiwidHJpYWwiXQ",
+    "contents": [
+      "KwUed_IuBIbi5YwAOunJdg",
+      "employer_verification",
+      "trial"
+    ]
+  },
+  {
+    "digest": "AvE0L0FyvlOuORLtX2v0waDGwaor8o0ADYiQ1LJpwXg",
+    "disclosure": "WyJVY1B1Q0ZDWnJoeExHWW9LUldZUEdRIiwiZW1wbG95ZXJfcmVnaXN0cmF0aW9uX251bWJlciIsIjEyMzQ1NjctOCJd",
+    "contents": [
+      "UcPuCFCZrhxLGYoKRWYPGQ",
+      "employer_registration_number",
+      "1234567-8"
+    ]
+  }
+]
