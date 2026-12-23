@@ -36,7 +36,9 @@ jobs:
           for f in index.html credentials/0.1.0/EmployeeCredentialVCT.json \
               templates/svg/EmployeeCredential_v1.svg \
               rulebooks/employee/0.1/rulebook-employee.html \
-              rulebooks/employee/0.1/schema-meta.json; do
+              rulebooks/employee/0.1/schema-meta.json \
+              rulebooks/employee/0.2/rulebook-employee.html \
+              rulebooks/employee/0.2/schema-meta.json; do
             [ -e "_site/$f" ] || { echo "::error::_site/$f is missing"; status=1; }
           done
           grep -q '{{given_name}}' _site/index.html || { echo "::error::Placeholders were substituted"; status=1; }
