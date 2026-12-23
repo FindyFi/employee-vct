@@ -1,0 +1,20 @@
+{
+  "id": "f23e168c-30a8-4adb-8d30-9c1388f2159d",
+  "version": "0.2.0",
+  "rulebookURI": "https://employee.digicredential.eu/rulebooks/employee/0.2/rulebook-employee.html",
+  "trustedAuthorities": [
+    {
+      "frameworkType": "openid_federation",
+      "value": "https://findy.trustregistry.eu"
+    }
+  ],
+  "attestationLoS": "iso_18045_basic",
+  "bindingType": "key",
+  "supportedFormats": ["dc+sd-jwt"],
+  "schemaURIs": [
+    {
+      "formatIdentifier": "dc+sd-jwt",
+      "uri": "https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json"
+    }
+  ]
+}

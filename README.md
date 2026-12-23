@@ -1,18 +1,18 @@
 # Employee credential as an SD-JWT VC
 
-This repository publishes the SD-JWT VC Type Metadata and the [Attestation Rulebook](rulebooks/employee/0.1/rulebook-employee.md) of an employee credential: proof, in a digital wallet, that the holder works for an employer. Any issuer in the trust federation can use this `vct`:
+This repository publishes the SD-JWT VC Type Metadata and the [Attestation Rulebook](rulebooks/employee/0.2/rulebook-employee.md) of an employee credential: proof, in a digital wallet, that the holder works for an employer. Any issuer in the trust federation can use this `vct`:
 
 ```text
 https://employee.digicredential.eu/credentials/0.1.0/EmployeeCredentialVCT.json
 ```
 
-**This is a draft, version 0.1.**
+**This is a draft: type version 0.1.0, rulebook version 0.2.**
 
 ![The example card, as a wallet shows it](examples/employee.svg)
 
 ## Claims
 
-Every claim is selectively disclosable (`sd`: `always`), also the employer's. The [rulebook](rulebooks/employee/0.1/rulebook-employee.md#2-attestation-attributes-and-metadata) defines them.
+Every claim is selectively disclosable (`sd`: `always`), also the employer's. Each employer has its own issuer, though, and `iss` is always visible. The [rulebook](rulebooks/employee/0.2/rulebook-employee.md#2-attestation-attributes-and-metadata) defines them.
 
 | Group | Claims |
 | --- | --- |
@@ -21,7 +21,7 @@ Every claim is selectively disclosable (`sd`: `always`), also the employer's. Th
 | Employer | `employer_legal_name` (mandatory), `employer_verification` (mandatory), `employer_trade_names`, `employer_uri`, `employer_address`, `employer_email`, `employer_phone` |
 | Employer's identifiers, at least one | `employer_registration_number`, `employer_vat_number`, `employer_euid`, `employer_lei`, `employer_eori`, `employer_excise_number`, `employer_tax_reference`, `employer_other_ids` |
 
-If a verifier doesn't ask for `employer_verification`, or the holder doesn't disclose it, the verifier can't tell an employer on a trial account (`trial`) from a verified one (`verified`).
+If a verifier doesn't ask for `employer_verification`, or the holder doesn't disclose it, the verifier can't tell how the employer's data was checked: by a Service Provider with further measures (`verified`), by a Service Provider's automated checks (`checked`), or stated by an employer that issues itself (`self_attested`).
 
 ## Card template
 
