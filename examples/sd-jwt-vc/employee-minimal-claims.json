@@ -10,6 +10,6 @@
     }
   },
   "employer_legal_name": "Example Company Oy",
-  "employer_verification": "trial",
+  "employer_verification": "checked",
   "employer_registration_number": "1234567-8"
 }

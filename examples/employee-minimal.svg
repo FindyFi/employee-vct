@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 540" width="856" height="540" role="img" aria-labelledby="title desc">
   <title id="title"> , Example Company Oy</title>
-  <desc id="desc"> , , Example Company Oy 1234567-8 (trial)</desc>
+  <desc id="desc"> , , Example Company Oy 1234567-8 (checked)</desc>
   <defs>
     <clipPath id="card"><rect width="856" height="540" rx="32"/></clipPath>
     <clipPath id="text-area"><rect x="56" y="0" width="744" height="440"/></clipPath>
@@ -58,6 +58,6 @@
   </switch>
   <g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="28" font-weight="700" fill="#0d0342">
     <text x="56" y="500" clip-path="url(#footer-left)">1234567-8</text>
-    <text x="800" y="500" text-anchor="end" clip-path="url(#footer-right)">trial</text>
+    <text x="800" y="500" text-anchor="end" clip-path="url(#footer-right)">checked</text>
   </g>
 </svg>

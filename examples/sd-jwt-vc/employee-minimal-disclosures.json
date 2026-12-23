@@ -1,27 +1,27 @@
 [
   {
-    "digest": "K8fd_oG6gugUbQCaxtZVlhYgzY8DxzvbgfmCAoQNkvM",
-    "disclosure": "WyI1WlY3NGRSXzdpQmtheG1BT0pkeGx3IiwiZW1wbG95ZXJfbGVnYWxfbmFtZSIsIkV4YW1wbGUgQ29tcGFueSBPeSJd",
+    "digest": "Ut3CHShI3VEKn9tmzcnPYE-8fe92xbHqK3EyzxgtL9k",
+    "disclosure": "WyJvaklXR3ZLdl9aMHh2ZGxGdk5iRzhBIiwiZW1wbG95ZXJfbGVnYWxfbmFtZSIsIkV4YW1wbGUgQ29tcGFueSBPeSJd",
     "contents": [
-      "5ZV74dR_7iBkaxmAOJdxlw",
+      "ojIWGvKv_Z0xvdlFvNbG8A",
       "employer_legal_name",
       "Example Company Oy"
     ]
   },
   {
-    "digest": "v7N9ep0wwON04fuFwm4Bd0TMoLMe4FbyT5epXdmjJeM",
-    "disclosure": "WyJLd1VlZF9JdUJJYmk1WXdBT3VuSmRnIiwiZW1wbG95ZXJfdmVyaWZpY2F0aW9uIiwidHJpYWwiXQ",
+    "digest": "AYLHnadcdX1Kiq-FLRjadzaL8k2p_UEXIbj1lbCGo38",
+    "disclosure": "WyIwM0FuazBOWnhKMWd1b1c5eFg2SDlnIiwiZW1wbG95ZXJfdmVyaWZpY2F0aW9uIiwiY2hlY2tlZCJd",
     "contents": [
-      "KwUed_IuBIbi5YwAOunJdg",
+      "03Ank0NZxJ1guoW9xX6H9g",
       "employer_verification",
-      "trial"
+      "checked"
     ]
   },
   {
-    "digest": "AvE0L0FyvlOuORLtX2v0waDGwaor8o0ADYiQ1LJpwXg",
-    "disclosure": "WyJVY1B1Q0ZDWnJoeExHWW9LUldZUEdRIiwiZW1wbG95ZXJfcmVnaXN0cmF0aW9uX251bWJlciIsIjEyMzQ1NjctOCJd",
+    "digest": "1u-nq75NklAeAhqTAyywSMJNGnEcB4Rntdk-A0YXxfA",
+    "disclosure": "WyJXUENwdkVUMGw2Zk9tZ0lYYUFwZjZBIiwiZW1wbG95ZXJfcmVnaXN0cmF0aW9uX251bWJlciIsIjEyMzQ1NjctOCJd",
     "contents": [
-      "UcPuCFCZrhxLGYoKRWYPGQ",
+      "WPCpvET0l6fOmgIXaApf6A",
       "employer_registration_number",
       "1234567-8"
     ]
